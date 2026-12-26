@@ -373,6 +373,9 @@
                 "engine_car"
             ],
             "defaultPart": "iv_tpp:engine_i4_gasoline_normal_aut",
+            "conditionalDefaultParts": {
+                "trin_garage_engine_v6": "iv_tpp:engine_v6_gasoline_normal_aut"
+            },
             "interactableVariables": [
                 [
                     "door_hood"
