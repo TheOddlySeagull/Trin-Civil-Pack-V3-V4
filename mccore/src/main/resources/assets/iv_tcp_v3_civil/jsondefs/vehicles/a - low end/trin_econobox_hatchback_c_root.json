@@ -181,6 +181,7 @@
                 2.0
             ],
             "defaultPart": "iv_tpp:trin_seat_1_gray",
+            "toneIndex": 1,
             "rot": [
                 0.0,
                 0.0,
@@ -208,6 +209,7 @@
                 2.0
             ],
             "defaultPart": "iv_tpp:trin_seat_1_gray",
+            "toneIndex": 1,
             "rot": [
                 0.0,
                 0.0,
@@ -258,6 +260,7 @@
                 1.0
             ],
             "defaultPart": "iv_tpp:trin_seat_1_gray",
+            "toneIndex": 1,
             "rot": [
                 0.0,
                 0.0,
@@ -308,6 +311,7 @@
                 1.0
             ],
             "defaultPart": "iv_tpp:trin_seat_1_gray",
+            "toneIndex": 1,
             "rot": [
                 0.0,
                 0.0,
@@ -961,6 +965,9 @@
     "definitions": [
         {
             "subName": "_purewhite_g",
+            "partTones": [
+                "_gray"
+            ],
             "name": "Trin Econobox Hatchback Coupe Root Trim - Pure White Paint, Gray Interior",
             "extraMaterialLists": [
                 [
@@ -971,6 +978,9 @@
         },
         {
             "subName": "_pink_g",
+            "partTones": [
+                "_gray"
+            ],
             "name": "Trin Econobox Hatchback Coupe Root Trim - Pink Paint, Gray Interior",
             "extraMaterialLists": [
                 [
@@ -981,6 +991,9 @@
         },
         {
             "subName": "_oakgreen_g",
+            "partTones": [
+                "_gray"
+            ],
             "name": "Trin Econobox Hatchback Coupe Root Trim - Oak Green Paint, Gray Interior",
             "extraMaterialLists": [
                 [

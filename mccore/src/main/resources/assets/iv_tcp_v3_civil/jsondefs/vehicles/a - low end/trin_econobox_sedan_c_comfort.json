@@ -182,6 +182,7 @@
                 2.0
             ],
             "defaultPart": "iv_tpp:trin_seat_1_gray",
+            "toneIndex": 1,
             "rot": [
                 0.0,
                 0.0,
@@ -209,6 +210,7 @@
                 2.0
             ],
             "defaultPart": "iv_tpp:trin_seat_1_gray",
+            "toneIndex": 1,
             "rot": [
                 0.0,
                 0.0,
@@ -259,6 +261,7 @@
                 1.0
             ],
             "defaultPart": "iv_tpp:trin_seat_1_gray",
+            "toneIndex": 1,
             "rot": [
                 0.0,
                 0.0,
@@ -309,6 +312,7 @@
                 1.0
             ],
             "defaultPart": "iv_tpp:trin_seat_1_gray",
+            "toneIndex": 1,
             "rot": [
                 0.0,
                 0.0,
@@ -962,6 +966,9 @@
     "definitions": [
         {
             "subName": "_pureblack_g",
+            "partTones": [
+                "_gray"
+            ],
             "name": "Trin Econobox Sedan Coupe Comfort Trim - Pure Black Paint, Gray Interior",
             "extraMaterialLists": [
                 [
@@ -972,6 +979,9 @@
         },
         {
             "subName": "_lavenderblue_g",
+            "partTones": [
+                "_gray"
+            ],
             "name": "Trin Econobox Sedan Coupe Comfort Trim - Lavender Blue Paint, Gray Interior",
             "extraMaterialLists": [
                 [
@@ -982,6 +992,9 @@
         },
         {
             "subName": "_milkcoffee_g",
+            "partTones": [
+                "_gray"
+            ],
             "name": "Trin Econobox Sedan Coupe Comfort Trim - Milk Coffee Paint, Gray Interior",
             "extraMaterialLists": [
                 [
@@ -992,6 +1005,9 @@
         },
         {
             "subName": "_harlequin_g",
+            "partTones": [
+                "_gray"
+            ],
             "name": "Trin Econobox Sedan Coupe Comfort Trim - Harlequin Livery, Gray Interior",
             "extraMaterialLists": [
                 [
