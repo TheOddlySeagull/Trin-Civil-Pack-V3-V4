@@ -28,7 +28,7 @@ Note: This pack does not add parts. You need the Trin Part Pack for engines, whe
 
 - Minecraft with Immersive Vehicles (MTS/IV)
 - Trin Part Pack (required for parts)
-- Supported MC versions targeted by this repo: 1.12.2, 1.16.5, and 1.20.1
+- Build targets: 1.12.2, 1.16.5, and 1.20.1. Supported Minecraft versions and mod loaders are recorded in `utils/release_compatibility.json`.
 
 ## Installation (Players)
 
@@ -39,21 +39,46 @@ Note: This pack does not add parts. You need the Trin Part Pack for engines, whe
 
 ## Building (Developers)
 
-This repository includes a Gradle multi-module build that produces versioned JARs into the `out/` directory.
+The Gradle multi-module build uses [Trin-Pack-Utils](https://github.com/TheOddlySeagull/Trin-Pack-Utils) as a pinned Git submodule.
 
-Prereqs:
-- JDK 8 and JDK 17
-- Git and Gradle wrapper (included)
+Prerequisites:
+- JDK 8 for Minecraft 1.12.2 and 1.16.5; JDK 17 for Minecraft 1.20.1.
+- Python 3.10+ and Git (Gradle wrapper included).
 
-Quick build:
-- Windows: `gradlew.bat buildForge1122 && gradlew.bat buildForge1165 && gradlew.bat buildForge1201`
-- Linux/macOS: `./gradlew buildForge1122 && ./gradlew buildForge1165 && ./gradlew buildForge1201`
+From the repository root, initialise the submodule and install its dependencies:
 
-Artifacts appear under `out/` as `Trin Civil Pack-<mcversion>-<packversion>.jar`.
+```sh
+git submodule update --init --recursive
+python -m pip install -r utils/requirements.txt
+```
+
+Build all three targets (replace the JDK paths with your installations):
+
+```sh
+python utils/compile.py --java8-home "/path/to/jdk8" --java17-home "/path/to/jdk17"
+```
+
+Build one target:
+
+```sh
+python utils/compile.py --versions 1.20.1 --java17-home "/path/to/jdk17"
+```
+
+The same commands work on Windows with the appropriate JDK paths. The shared compiler selects the platform's Gradle wrapper. Artifacts appear under `out/` as `Trin Civil Pack-<mcversion>-<packversion>.jar`.
+
+The pack-specific settings are in `pack-utils.json`. ID conversion runs for every configured target; item model generation and texture relocation run only for 1.20.1. Specular maps are generated before building, as in the previous CI workflow, with tolerance 0, without overwriting existing maps or deleting orphaned maps. JSON validation is not enabled as a build requirement. The compiler restores material IDs, item textures and generated item models after builds, including ordinary build failures. Do not edit the assets during compilation.
+
+For manual damage-animation maintenance, the former `model_damaged.py` is replaced by the shared command:
+
+```sh
+python utils/vehicle_damager.py mccore/src/main/resources/assets/iv_tcp_v3_civil/jsondefs/vehicles
+```
 
 CI:
-- The GitHub Actions workflow builds on push/PR, uploads artifacts, and publishes releases on numeric version tags.
-- Tagged builds embed the tag version in all Forge and NeoForge metadata. Other builds use the latest valid release version from `global_version`, unless `-PreleaseVersion=<version>` is supplied.
+- GitHub Actions checks out the pinned submodule, builds on push/PR, uploads artifacts for all three targets, and publishes releases on numeric version tags.
+- Release notes and the attached `release-compatibility.json` describe the supported versions per existing JAR. Publishing to CurseForge and Modrinth remains manual.
+- Tagged builds embed the tag version in all Forge and NeoForge metadata. Other builds use `global_version`, unless `--release-version <version>` is supplied to the shared compiler.
+- To update the shared tools, select a new commit inside `utils` and commit the changed submodule pointer in this repository.
 
 ## Other Trin Packs
 
