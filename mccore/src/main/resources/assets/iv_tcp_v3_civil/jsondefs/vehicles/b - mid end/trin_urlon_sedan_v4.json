@@ -305,7 +305,6 @@
                 0.0,
                 0.0
             ],
-            "toneIndex": 1,
             "defaultPart": "iv_tpp:engine_i4_gasoline_normal_aut",
             "maxValue": 0.65,
             "types": [
@@ -1257,7 +1256,7 @@
             "name": "Trin Urlon Sedan V4 - Dev Paint, Gray Interior",
             "extraMaterialLists": [
                 [
-                    "mts:iv_tpp.upholstery_pile_white:0:3"
+                    "mts:iv_tpp.upholstery_pile_gray:0:3"
                 ]
             ],
             "partTones": [

@@ -758,6 +758,9 @@
     "definitions": [
         {
             "subName": "_white_g",
+            "partTones": [
+                "_gray"
+            ],
             "name": "Trin Rodeo Cabrio root trim - white paint, gray interior",
             "extraMaterialLists": [
                 [
@@ -768,6 +771,9 @@
         },
         {
             "subName": "_carminred_g",
+            "partTones": [
+                "_gray"
+            ],
             "name": "Trin Rodeo Cabrio root trim - carmin red paint, gray interior",
             "extraMaterialLists": [
                 [
@@ -778,6 +784,9 @@
         },
         {
             "subName": "_teal_g",
+            "partTones": [
+                "_gray"
+            ],
             "name": "Trin Rodeo Cabrio root trim - teal paint, gray interior",
             "extraMaterialLists": [
                 [

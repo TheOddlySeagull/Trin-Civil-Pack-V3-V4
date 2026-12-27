@@ -1316,8 +1316,8 @@
             "subName": "_jetblack_milkcoffee_black",
             "partTones": [
                 "_black",
-                "_midend_r2_black",
-                "_lowend_black"
+                "_midend_r2_g",
+                "_lowend_g"
             ],
             "modelName": "trin_footpather",
             "name": "Trin Footpather Special Six - Jet Black & Milk Coffee Paint, Black Interior",
@@ -1369,18 +1369,18 @@
         {
             "subName": "_teal_glacierwhite_gray_blue",
             "partTones": [
-                "_gray_blue",
-                "_midend_r2_gray_blue",
-                "_lowend_gray_blue"
+                "_grayblue",
+                "_midend_r2_g",
+                "_lowend_g"
             ],
             "modelName": "trin_footpather",
-            "name": "Trin Footpather Special Six - Teal & Glacier White Paint, Gran & Blue Interior",
+            "name": "Trin Footpather Special Six - Teal & Glacier White Paint, Gray & Blue Interior",
             "description": "A rare gem - refined, leather-clad, and powered by a punchy V6 hidden behind a friendly face.\n2 doors, 3 seats\n\nRecommended parts:\nLarge Sized Wheels (x4)\nI4 Engine\nModel 1 Seats",
             "extraMaterialLists": [
                 [
                     "mts:iv_tpp.paint_bucket_teal:0:1",
                     "mts:iv_tpp.paint_bucket_glacierwhite:0:1",
-                    "mts:iv_tpp.upholstery_pile_gray_blue:0:3"
+                    "mts:iv_tpp.upholstery_pile_grayblue:0:3"
                 ]
             ]
         },
@@ -1388,8 +1388,8 @@
             "subName": "_tomato_sand_brown",
             "partTones": [
                 "_brown",
-                "_midend_r2_brown",
-                "_lowend_brown"
+                "_midend_r2_b",
+                "_lowend_b"
             ],
             "modelName": "trin_footpather",
             "name": "Trin Footpather Special Six - Tomato & Sand Paint, Brown Interior",

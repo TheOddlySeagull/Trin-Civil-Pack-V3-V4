@@ -1134,6 +1134,9 @@
         },
         {
             "subName": "_panthera_t",
+            "partTones": [
+                "_beige"
+            ],
             "name": "Trin Flugoral substantial trim - leopard skin, tan interior",
             "description": "\nSkin is added by Immersive Vehicles Vanity, not part of original pack.",
             "extraMaterialLists": [

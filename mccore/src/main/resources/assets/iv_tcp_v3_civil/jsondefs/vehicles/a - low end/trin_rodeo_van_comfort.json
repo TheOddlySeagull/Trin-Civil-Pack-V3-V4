@@ -858,6 +858,9 @@
     "definitions": [
         {
             "subName": "_jetblack_g",
+            "partTones": [
+                "_gray"
+            ],
             "name": "Trin Rodeo Van comfort trim - jet black paint, gray interior",
             "extraMaterialLists": [
                 [
@@ -868,6 +871,9 @@
         },
         {
             "subName": "_tungsten_g",
+            "partTones": [
+                "_gray"
+            ],
             "name": "Trin Rodeo Van comfort trim - tungsten paint, gray interior",
             "extraMaterialLists": [
                 [
@@ -878,6 +884,9 @@
         },
         {
             "subName": "_fireorange_g",
+            "partTones": [
+                "_gray"
+            ],
             "name": "Trin Rodeo Van comfort trim - fire orange paint, gray interior",
             "extraMaterialLists": [
                 [

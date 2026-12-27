@@ -200,6 +200,7 @@
                 "seat"
             ],
             "defaultPart": "iv_tpp:trin_seat_3_gray",
+            "toneIndex": 2,
             "interactableVariables": [
                 [
                     "door_fl"
@@ -227,6 +228,7 @@
                 "seat"
             ],
             "defaultPart": "iv_tpp:trin_seat_3_gray",
+            "toneIndex": 2,
             "interactableVariables": [
                 [
                     "door_fr"
@@ -254,6 +256,7 @@
                 "seat"
             ],
             "defaultPart": "iv_tpp:trin_seat_3_gray",
+            "toneIndex": 2,
             "interactableVariables": [
                 [
                     "door_rl"
@@ -284,6 +287,7 @@
                 "seat"
             ],
             "defaultPart": "iv_tpp:trin_seat_3_gray",
+            "toneIndex": 2,
             "interactableVariables": [
                 [
                     "door_rr"
