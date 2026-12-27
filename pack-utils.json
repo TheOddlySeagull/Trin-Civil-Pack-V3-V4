@@ -1,0 +1,20 @@
+{
+    "minecraftVersions": [
+        "1.12.2",
+        "1.16.5",
+        "1.20.1"
+    ],
+    "utilities": {
+        "validateJson": false,
+        "convertItemIds": true,
+        "generateSpecularMaps": true,
+        "generateItemModels": true
+    },
+    "specularMaps": {
+        "noiseTolerance": 0,
+        "overrideExisting": false,
+        "multithreading": false,
+        "cleanupOrphans": false,
+        "exclude": []
+    }
+}

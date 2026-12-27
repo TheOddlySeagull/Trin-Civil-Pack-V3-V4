@@ -48,3 +48,7 @@ out/
 my_own_readme.md
 *.json.bak
 __pycache__/*
+
+# Shared compiler transient item preparation manifests
+/.item_png_move_manifest.json
+/.item_model_manifest.json
